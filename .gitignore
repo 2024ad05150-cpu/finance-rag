@@ -1,0 +1,8 @@
+.env
+.venv/
+venv/
+chroma_db/
+storage/chroma_db/
+logs/
+__pycache__/
+*.py[cod]

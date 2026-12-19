@@ -1,0 +1,238 @@
+India’s Debt Markets: Shaping the Next Chapter 
+Address by Shri Rohit Jain, Deputy Governor, Reserve Bank of India, at the 
+FIMMDA Connect Event, Mumbai, December 1, 2026 
+Shri Shamsher Singh, Chairperson, FIMMDA; Shri Ravindranath, CEO, 
+FIMMDA; distinguished guests; my colleagues from Reserve Bank of India; 
+ladies and gentlemen. It is a pleasure to be amongst you today.  
+2. 
+Let me begin by congratulating FIMMDA on completing its first year as 
+a recognised Self-Regulatory Organisation (SRO). Since its establishment in 
+1998, FIMMDA has contributed significantly to standardising market 
+practices, facilitating product development and fostering market discipline. The 
+aspiration to function as an SRO dates back to its inception. Its formal 
+recognition in May last year marked the culmination of a long journey and the 
+beginning of a new one, with greater opportunities and responsibilities in 
+shaping our financial markets. 
+3. 
+FIMMDA’s journey has, in many ways, mirrored the evolution of India’s 
+debt markets. Over the past three decades, we have built markets of 
+considerable scale and sophistication. In the years ahead, however, these 
+markets will be called upon to do much more. Our economy's financing needs 
+are evolving, investor preferences are changing, and the global financial 
+environment is becoming more complex. 
+4. 
+today.  
+Against this backdrop, I would like to explore three questions with you 
+(i) How are global debt markets changing, and what does this mean for 
+India? 
+(ii) What kind of debt markets will we need to support our economic 
+aspirations?  
+(iii)  How do we go about building those markets together? 
+The changing global debt landscape 
+5. 
+The world is asking more of its bond markets at a time when these 
+markets may be becoming more susceptible to shocks. To understand why, let 
+us look at what is happening on both sides of the market. 
+Supply side 
+6. 
+On the supply side, successive economic shocks have left governments 
+with elevated levels of debt. Ageing populations, healthcare and pension 
+commitments, climate-related expenditure and rising defence spending are 
+likely to keep borrowing requirements high. According to the IMF, global 
+public debt stood at nearly 94 per cent of GDP in 2025 and is projected to 
+reach 100 per cent by 2029, a level last seen in the aftermath of the Second 
+World War1. 
+7. 
+Governments are not alone in their demand for resources. The 
+technological transformation underway, particularly investments in artificial 
+intelligence and its associated infrastructure, is generating enormous financing 
+requirements2. These are increasingly being met through debt issuance at a time 
+when sovereign borrowing requirements are already elevated. 
+1Kristalina Georgieva, Managing Director, International Monetary Fund, "Navigating the Crosscurrents of a 
+Changing World Economy," Curtain Raiser speech, 2026 Annual Meetings, Bangkok, 7 October 2026, 
+https://www.imf.org/en/news/articles/2026/10/07/sp100726-2026-annual-meetings-curtain-raiser 
+2 International Monetary Fund, Global Financial Stability Report: Resilience, Risk, and Transformation 
+(Washington, DC, October 2026), Chapter 1, "Beneath the Resilience: Rising Risks, Unresolved 
+Vulnerabilities," p. 3 and note 3, The report notes that The IMF notes that hyperscalers' share of global 
+investment-grade bond issuance has risen from less than 1 per cent in 2024 to about 10 per cent. Further, 
+Investment-grade bond issuance accounted for 40 percent of total bond issuance—including sovereign 
+bonds—in the euro area, the United Kingdom, and the United States on a duration-weighted basis in the 
+first quarter of 2026. Large AI-related investment-grade bond issuance could therefore compete with 
+sovereign bond issuance. https://www.imf.org/en/publications/gfsr/issues/2026/10/13/global-financial
+stability-report-october-2026.  
+2 
+Demand side3 
+8. 
+What is equally interesting is the changing nature of demand. Major 
+central banks have been reducing their bond holdings. The gradual shift from 
+defined benefit to defined contribution pension arrangements is altering 
+institutional investment preferences. As a result, some traditional sources of 
+relatively price-insensitive bond demand are receding. 
+9. 
+Alongside these developments, more price-sensitive investors, including 
+hedge funds, are assuming a larger role in some major sovereign bond markets. 
+While they contribute to liquidity and price discovery, strategies involving high 
+leverage and reliance on short-term funding can amplify market stress. Falling 
+bond prices could trigger margin calls, forcing investors to sell bonds and 
+thereby accentuating the very price movements that prompted the selling. 
+10. 
+Thus, even as borrowing requirements increase, the composition of 
+investors and the nature of market intermediation are changing. For India, 
+these developments underscore the importance of building domestic debt 
+markets that are deep enough to finance our growth and resilient enough to 
+navigate external shocks. 
+India’s debt markets: from scale to depth 
+11. 
+India approaches these challenges from a position of considerable 
+strength. Successive reforms, fiscal discipline and prudent debt management 
+have contributed to the development of our debt markets.  
+12. 
+Since 2011, the outstanding stock of central government securities has 
+increased more than sixfold, state government securities more than twelvefold 
+3OECD (2026), Global Debt Report 2026: Sustaining Debt Market Resilience Under Growing Pressure, 
+OECD Publishing, Paris, https://doi.org/10.1787/e9d80efd-en.   
+3 
+and corporate bonds nearly sevenfold. Our trading, clearing and settlement 
+infrastructure compares favourably with that of several developed markets. 
+13. 
+At a time when several sovereigns have been shortening the maturity of 
+their borrowings, India has moved in the opposite direction. The weighted 
+average maturity of central government securities issued has increased from 
+about 12 years to nearly 19 years over the past 15 years.  
+14. 
+These are significant achievements to which many in this room have 
+contributed. However, a larger market is not necessarily a deeper market. While size 
+reflects the volume of debt outstanding, depth reflects a market’s ability to 
+absorb transactions without significant price movements. A well-developed 
+market provides liquidity across securities, maturities and transaction sizes, 
+even under challenging market conditions. 
+15. 
+Viewed through this lens, some features of our markets merit reflection. 
+While we have successfully extended the maturity profile of government debt, 
+liquidity has not extended commensurately along the yield curve. Over 60 per 
+cent of secondary market trading this year has been concentrated in the seven 
+to ten-year segment. State Government Securities, despite their growing size, 
+witness relatively low turnover. Liquidity for smaller transactions remains 
+limited. 
+16. 
+Similar patterns are evident in our funding and risk management 
+markets. Repo market activity is predominantly overnight, while liquidity in 
+interest rate derivatives remains concentrated in a single product.  
+17. 
+These observations underscore the interdependence of our bond, 
+funding and derivatives markets. The next phase of market development must 
+focus not merely on expanding individual markets but on strengthening the 
+ecosystem that enables securities to be traded, financed and hedged efficiently.  
+4 
+The markets India will need 
+18. 
+Having successfully expanded the capacity of our markets to absorb 
+debt, how do we now enhance their capacity to absorb transactions and 
+transfer risks?  Let us look at this from three perspectives: the borrower, the 
+investor and the intermediary. 
+For the borrower, wider financing choices  
+19. 
+From the borrower's perspective, India’s growing economy will require 
+substantial long-term capital for infrastructure, manufacturing, urbanisation 
+and technological transformation. A deeper corporate bond market can 
+complement bank financing, offer businesses wider financing choices and free 
+up lending capacity in banks. 
+For the investor, greater opportunities  
+20. 
+Turning to investors, we devote considerable attention to borrowing 
+calendars, auction sizes and fiscal developments. Demand deserves equal 
+attention. Who, for instance, will be the natural buyers of our 30-year and 40
+year bonds a decade from now? 
+21. 
+Insurers, pension funds and provident funds are likely to remain 
+important buyers. However, we cannot take their appetite for long-duration 
+assets for granted. Channelising household savings through investment and 
+retirement products, alongside greater international participation, could 
+broaden the sources of demand. 
+For the intermediary, an enabling ecosystem 
+22. 
+For intermediaries, the economics of providing liquidity assume 
+particular importance. Market-making involves more than quoting a price. It 
+requires capital, inventory, funding and risk management. Each comes at a cost. 
+23. 
+The ability to trade a bond is closely linked to the ability to finance and 
+hedge a position in it. Well-developed repo and derivatives markets can help 
+5 
+intermediaries provide liquidity across securities and maturities. We need not 
+only to understand the economics of market-making, but also to foster 
+conditions that make providing liquidity commercially attractive and 
+sustainable. 
+How do we get there? 
+24. 
+How then do we translate these aspirations into reality? The answers 
+may not always be evident, nor may they lie with any one institution. This is 
+where we need to draw upon our collective experience, exchange ideas and 
+work together to find solutions. 
+25. 
+Market development often presents a collective action problem. 
+Potential users of a new derivative may wait for sufficient liquidity before 
+transacting, while market-makers may wait for sustained demand before 
+committing resources. Both positions are commercially understandable. Yet, if 
+everyone waits, the market may never develop. 
+26. 
+Bringing potential users and market-makers together to identify 
+common needs, address impediments and explore commercially viable 
+solutions could help break this impasse. Similar collaborative efforts could help 
+develop liquidity in selected State Government Securities or build a more active 
+term repo market. We could build upon the experience gained in these 
+segments. 
+27. 
+We must evaluate our developmental initiatives by their outcomes. Are 
+more investors participating? Is liquidity extending across maturities? Are the 
+instruments we have introduced being used to manage risks? The answers to 
+these questions should inform our subsequent efforts. 
+28. 
+This brings me back to FIMMDA. As I mentioned at the outset, 
+FIMMDA has evolved alongside our financial markets. Its recognition as an 
+SRO provides an opportunity to assume greater responsibility for market 
+6 
+development, bring market participants together to address common 
+challenges and uphold high standards of market conduct. The newly 
+constituted Technical Consultative Committee on Financial Markets provides 
+another avenue for constructive engagement with the Reserve Bank. 
+29. 
+Throughout this process, resilience must remain central to our 
+developmental efforts. Our objective is not simply to build more active 
+markets, but markets that continue to function well even when conditions are 
+difficult. 
+Concluding remarks 
+30. 
+The next chapter in the development of India’s debt markets should be 
+defined not merely by how much larger our markets become, but by how much 
+better they serve our economy. As India enters its next phase of economic 
+growth, let us build debt markets that not only keep pace with that growth but 
+also help make it possible. 
+31. 
+I would like to outline five key expectations from the market 
+participants: 
+i. 
+ii. 
+iii. 
+iv. 
+Increasing Responsibility: Financial markets have become 
+considerably more sophisticated, interconnected and technology driven. 
+Consequently, the responsibilities of market participants are also 
+increasing. 
+Shared Partnership: RBI and market participants are partners in the 
+development of financial markets. 
+Balance Individual and Ecosystem Interests: Market participants 
+should look not only at own interests but also consider what is good for 
+the overall development of the market. 
+Sustained Capacity Building: There is a need to continuously invest 
+in people, technology, risk management and market infrastructure. 
+7 
+v. 
+Anchor Innovation with Governance: It needs to be ensured that 
+technological advancement is accompanied by appropriate governance, 
+resilience and risk controls. 
+32. 
+The Reserve Bank remains committed to supporting the development 
+of our financial markets. I look forward to engaging with all of you as we shape 
+this next chapter together. Thank you. 
+***** 
+8 
